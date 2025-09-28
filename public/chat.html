@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Group Chat</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="chat-container">
+      <div
+        id="chat-header"
+        style="display: flex; justify-content: space-between"
+      >
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+          <path
+            d="M19 12H5M5 12L12 19M5 12L12 5"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+
+        <p>Fun Friday Group</p>
+        <button id="toggle-anon">
+          <img src="image.png" height="40px" alt="" />
+        </button>
+      </div>
+      <div id="messages"></div>
+      <div
+        id="anon-notice"
+        style="
+          display: none;
+          text-align: center;
+          padding: 5px;
+          background: #fffae6;
+          border: 1px solid #ffd700;
+          margin-bottom: 5px;
+          border-radius: 5px;
+          display: flex;
+          justify-content: space-evenly;
+        "
+      >
+        <img src="image.png" height="25px" alt="" />
+
+        You are now anonymous
+        <img src="image.png" height="25px" alt="" />
+      </div>
+      <form id="chat-form">
+        <input
+          id="msg-input"
+          autocomplete="off"
+          placeholder="Type a message..."
+        />
+        <button>➤</button>
+      </form>
+
+    </div>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="client.js"></script>
+  </body>
+</html>
